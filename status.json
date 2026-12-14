@@ -1,13 +1,13 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w5",
- "updated": "2026-12-14 19:50 UTC",
+ "updated": "2026-12-14 20:20 UTC",
  "tasks": [
   {
    "court": "os_pleven",
    "label": "ОС Плевен",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 3633,
    "other": 999
@@ -17,10 +17,10 @@
    "label": "ОС Кюстендил",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 05 № 474",
+   "decisions": 127,
+   "other": 225
   },
   {
    "court": "os_gabrovo",
@@ -229,8 +229,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 127,
+   "other": 225
   },
   {
    "court": "os_gabrovo",
