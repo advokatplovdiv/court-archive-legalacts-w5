@@ -2,10 +2,10 @@
  "task": 0,
  "year_i": 2,
  "kind_i": 1,
- "n": 444,
- "misses": 11,
+ "n": 451,
+ "misses": 18,
  "done_tasks": [],
- "pause_until": 1797228508.0963411,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 16,
  "disc": 1
 }
