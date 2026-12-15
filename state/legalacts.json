@@ -2,13 +2,13 @@
  "task": 1,
  "year_i": 5,
  "kind_i": 1,
- "n": 17,
- "misses": 3,
+ "n": 42,
+ "misses": 28,
  "done_tasks": [
   "os_pleven"
  ],
- "pause_until": 1797337898.697749,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 53,
  "disc": 1,
  "blocked_runs": 0
 }
