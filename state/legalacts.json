@@ -10,14 +10,10 @@
   "os_gabrovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 155,
+ "cycle_reqs": 390,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [
-  [
-   0,
-   2015
-  ],
   [
    1,
    2020
@@ -110,6 +106,11 @@
     "probed": 85,
     "found_cases": 5,
     "acts": 5
+   },
+   "2015": {
+    "probed": 77,
+    "found_cases": 8,
+    "acts": 8
    }
   }
  }
