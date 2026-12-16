@@ -2,15 +2,15 @@
  "task": 3,
  "year_i": 1,
  "kind_i": 1,
- "n": 54,
- "misses": 2,
+ "n": 396,
+ "misses": 0,
  "done_tasks": [
   "os_pleven",
   "os_kyustendil",
   "os_gabrovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 504,
+ "cycle_reqs": 1251,
  "disc": 1,
  "blocked_runs": 0
 }
