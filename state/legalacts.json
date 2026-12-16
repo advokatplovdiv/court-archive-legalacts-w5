@@ -1,9 +1,9 @@
 {
  "task": 4,
- "year_i": 0,
- "kind_i": 1,
- "n": 896,
- "misses": 5,
+ "year_i": 1,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_pleven",
   "os_kyustendil",
@@ -11,10 +11,15 @@
   "as_veliko_tarnovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 576,
- "disc": 1,
+ "cycle_reqs": 874,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   4,
+   2020
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_pleven": {
