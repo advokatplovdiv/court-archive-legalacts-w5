@@ -16,10 +16,6 @@
  "gapq": [
   [
    3,
-   2020
-  ],
-  [
-   3,
    2019
   ],
   [
@@ -124,6 +120,13 @@
     "acts": 0
    },
    "2015": {
+    "probed": 0,
+    "found_cases": 0,
+    "acts": 0
+   }
+  },
+  "as_veliko_tarnovo": {
+   "2020": {
     "probed": 0,
     "found_cases": 0,
     "acts": 0
