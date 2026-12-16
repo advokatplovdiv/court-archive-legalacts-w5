@@ -15,10 +15,6 @@
  "blocked_runs": 0,
  "gapq": [
   [
-   2,
-   2015
-  ],
-  [
    3,
    2020
   ],
@@ -124,6 +120,11 @@
    },
    "2016": {
     "probed": 1,
+    "found_cases": 0,
+    "acts": 0
+   },
+   "2015": {
+    "probed": 0,
     "found_cases": 0,
     "acts": 0
    }
