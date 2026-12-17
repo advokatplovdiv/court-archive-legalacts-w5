@@ -1,8 +1,8 @@
 {
  "task": 5,
- "year_i": 1,
+ "year_i": 2,
  "kind_i": 0,
- "n": 581,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_pleven",
@@ -12,10 +12,15 @@
   "adms_haskovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 524,
- "disc": 1,
+ "cycle_reqs": 1117,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   5,
+   2019
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_pleven": {
