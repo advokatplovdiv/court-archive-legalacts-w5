@@ -1,18 +1,19 @@
 {
- "task": 4,
- "year_i": 6,
+ "task": 5,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 273,
+ "misses": 1,
  "done_tasks": [
   "os_pleven",
   "os_kyustendil",
   "os_gabrovo",
-  "as_veliko_tarnovo"
+  "as_veliko_tarnovo",
+  "adms_haskovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 227,
- "disc": 0,
+ "cycle_reqs": 810,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,

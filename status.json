@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w5",
- "updated": "2026-12-17 09:32 UTC",
+ "updated": "2026-12-17 10:03 UTC",
  "tasks": [
   {
    "court": "os_pleven",
@@ -47,7 +47,7 @@
    "label": "АдмС Хасково",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 4357,
    "other": 1954
@@ -57,10 +57,10 @@
    "label": "АдмС Ловеч",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
+   "state": "върви",
+   "at": "2020 вид 07 № 273",
+   "decisions": 77,
+   "other": 118
   },
   {
    "court": "rs_pleven",
@@ -239,8 +239,8 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
-   "other": 0
+   "decisions": 77,
+   "other": 118
   },
   {
    "court": "adms_vidin",
