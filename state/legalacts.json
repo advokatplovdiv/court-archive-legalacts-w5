@@ -2,7 +2,7 @@
  "task": 4,
  "year_i": 3,
  "kind_i": 0,
- "n": 528,
+ "n": 718,
  "misses": 0,
  "done_tasks": [
   "os_pleven",
@@ -11,7 +11,7 @@
   "as_veliko_tarnovo"
  ],
  "pause_until": 0,
- "cycle_reqs": 546,
+ "cycle_reqs": 1212,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
