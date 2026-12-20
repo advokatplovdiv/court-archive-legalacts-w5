@@ -1,8 +1,8 @@
 {
  "task": 6,
  "year_i": 4,
- "kind_i": 0,
- "n": 8820,
+ "kind_i": 1,
+ "n": 173,
  "misses": 0,
  "done_tasks": [
   "os_pleven",
@@ -12,8 +12,8 @@
   "adms_haskovo",
   "adms_lovech"
  ],
- "pause_until": 1797800835.3304648,
- "cycle_reqs": 1400,
+ "pause_until": 0,
+ "cycle_reqs": 746,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
