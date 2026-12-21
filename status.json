@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w5",
- "updated": "2026-12-21 20:40 UTC",
+ "updated": "2026-12-21 21:11 UTC",
  "tasks": [
   {
    "court": "os_pleven",
@@ -78,8 +78,8 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2020 вид 01 № 2224",
-   "decisions": 299,
+   "at": "2020 вид 01 № 2600",
+   "decisions": 325,
    "other": 0
   },
   {
@@ -183,76 +183,6 @@
    "other": 0
   },
   {
-   "court": "os_pleven",
-   "label": "ОС Плевен",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 3651,
-   "other": 1006
-  },
-  {
-   "court": "os_kyustendil",
-   "label": "ОС Кюстендил",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 1824,
-   "other": 1881
-  },
-  {
-   "court": "os_gabrovo",
-   "label": "ОС Габрово",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 1017,
-   "other": 1006
-  },
-  {
-   "court": "as_veliko_tarnovo",
-   "label": "АС Велико Търново",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 1374,
-   "other": 2460
-  },
-  {
-   "court": "adms_haskovo",
-   "label": "АдмС Хасково",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 4357,
-   "other": 1954
-  },
-  {
-   "court": "adms_lovech",
-   "label": "АдмС Ловеч",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 1197,
-   "other": 1304
-  },
-  {
-   "court": "adms_vidin",
-   "label": "АдмС Видин",
-   "phase": 2,
-   "years": "2014-2010",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
-   "other": 0
-  },
-  {
    "court": "rs_pleven",
    "label": "РС Плевен",
    "phase": 2,
@@ -269,7 +199,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 299,
+   "decisions": 325,
    "other": 0
   },
   {
