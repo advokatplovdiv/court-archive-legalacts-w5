@@ -2,7 +2,7 @@
  "task": 7,
  "year_i": 2,
  "kind_i": 0,
- "n": 1647,
+ "n": 1919,
  "misses": 17,
  "done_tasks": [
   "os_pleven",
@@ -14,7 +14,7 @@
   "rs_pleven"
  ],
  "pause_until": 0,
- "cycle_reqs": 395,
+ "cycle_reqs": 966,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
