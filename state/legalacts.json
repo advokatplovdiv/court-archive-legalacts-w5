@@ -2,8 +2,8 @@
  "task": 7,
  "year_i": 4,
  "kind_i": 0,
- "n": 1507,
- "misses": 23,
+ "n": 1748,
+ "misses": 5,
  "done_tasks": [
   "os_pleven",
   "os_kyustendil",
@@ -14,7 +14,7 @@
   "rs_pleven"
  ],
  "pause_until": 0,
- "cycle_reqs": 881,
+ "cycle_reqs": 1389,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
