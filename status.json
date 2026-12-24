@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w5",
- "updated": "2026-12-24 09:13 UTC",
+ "updated": "2026-12-24 09:45 UTC",
  "tasks": [
   {
    "court": "os_pleven",
@@ -78,8 +78,8 @@
    "phase": 1,
    "years": "2020-2015",
    "state": "върви",
-   "at": "2016 вид 02 № 1231",
-   "decisions": 5503,
+   "at": "2016 вид 02 № 1524",
+   "decisions": 5529,
    "other": 0
   },
   {
@@ -199,7 +199,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 5503,
+   "decisions": 5529,
    "other": 0
   },
   {
