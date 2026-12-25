@@ -208,58 +208,6 @@
   "only_decisions": true
  },
  {
-  "court": "rs_nesebar",
-  "label": "РС Несебър",
-  "code": "RC215",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 3582,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
-  "court": "rs_gotse_delchev",
-  "label": "РС Гоце Делчев",
-  "code": "RC122",
-  "phase": 1,
-  "kinds": [
-   "01",
-   "02"
-  ],
-  "case_years": [
-   2020,
-   2019,
-   2018,
-   2017,
-   2016,
-   2015
-  ],
-  "size_2021": 2985,
-  "only_case_kinds": {
-   "02": [
-    "АНД",
-    "ЧАНД"
-   ]
-  },
-  "only_decisions": true
- },
- {
   "court": "rs_novi_pazar",
   "label": "РС Нови пазар",
   "code": "RC362",
