@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w5",
- "updated": "2026-12-27 17:35 UTC",
+ "updated": "2026-12-27 17:37 UTC",
  "tasks": [
   {
    "court": "os_pleven",
@@ -87,7 +87,7 @@
    "label": "РС Видин",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "decisions": 6060,
    "other": 0
@@ -97,9 +97,9 @@
    "label": "РС Нови пазар",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
-   "decisions": 0,
+   "state": "върви",
+   "at": "2020 вид 01 № 26",
+   "decisions": 9,
    "other": 0
   },
   {
@@ -219,7 +219,7 @@
    "years": "2014-2010",
    "state": "чака",
    "at": "",
-   "decisions": 0,
+   "decisions": 9,
    "other": 0
   },
   {
