@@ -1,8 +1,8 @@
 {
  "task": 9,
- "year_i": 2,
- "kind_i": 1,
- "n": 244,
+ "year_i": 3,
+ "kind_i": 0,
+ "n": 1,
  "misses": 0,
  "done_tasks": [
   "os_pleven",
@@ -16,10 +16,15 @@
   "rs_vidin"
  ],
  "pause_until": 0,
- "cycle_reqs": 475,
- "disc": 1,
+ "cycle_reqs": 1137,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   9,
+   2018
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_pleven": {
