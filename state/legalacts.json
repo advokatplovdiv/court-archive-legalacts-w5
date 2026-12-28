@@ -1,9 +1,9 @@
 {
- "task": 9,
- "year_i": 6,
+ "task": 10,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 494,
+ "misses": 74,
  "done_tasks": [
   "os_pleven",
   "os_kyustendil",
@@ -13,11 +13,12 @@
   "adms_lovech",
   "rs_pleven",
   "rs_shumen",
-  "rs_vidin"
+  "rs_vidin",
+  "rs_novi_pazar"
  ],
  "pause_until": 0,
- "cycle_reqs": 339,
- "disc": 0,
+ "cycle_reqs": 867,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
