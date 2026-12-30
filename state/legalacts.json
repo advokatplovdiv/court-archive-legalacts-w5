@@ -2,7 +2,7 @@
  "task": 11,
  "year_i": 4,
  "kind_i": 1,
- "n": 269,
+ "n": 426,
  "misses": 0,
  "done_tasks": [
   "os_pleven",
@@ -17,8 +17,8 @@
   "rs_novi_pazar",
   "rs_harmanli"
  ],
- "pause_until": 0,
- "cycle_reqs": 1124,
+ "pause_until": 1798652305.506044,
+ "cycle_reqs": 1400,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
