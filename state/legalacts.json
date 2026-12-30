@@ -2,8 +2,8 @@
  "task": 11,
  "year_i": 3,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 226,
+ "misses": 15,
  "done_tasks": [
   "os_pleven",
   "os_kyustendil",
@@ -18,8 +18,8 @@
   "rs_harmanli"
  ],
  "pause_until": 0,
- "cycle_reqs": 170,
- "disc": 0,
+ "cycle_reqs": 660,
+ "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
  "gapv": 1,
