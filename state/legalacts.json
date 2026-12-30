@@ -1,9 +1,9 @@
 {
  "task": 11,
- "year_i": 2,
- "kind_i": 1,
- "n": 468,
- "misses": 65,
+ "year_i": 3,
+ "kind_i": 0,
+ "n": 1,
+ "misses": 0,
  "done_tasks": [
   "os_pleven",
   "os_kyustendil",
@@ -17,11 +17,16 @@
   "rs_novi_pazar",
   "rs_harmanli"
  ],
- "pause_until": 1798618925.5880456,
- "cycle_reqs": 1400,
- "disc": 1,
+ "pause_until": 0,
+ "cycle_reqs": 170,
+ "disc": 0,
  "blocked_runs": 0,
- "gapq": [],
+ "gapq": [
+  [
+   11,
+   2018
+  ]
+ ],
  "gapv": 1,
  "gapstats": {
   "os_pleven": {
