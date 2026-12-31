@@ -1,9 +1,9 @@
 {
- "task": 12,
- "year_i": 6,
+ "task": 13,
+ "year_i": 0,
  "kind_i": 0,
- "n": 1,
- "misses": 0,
+ "n": 53,
+ "misses": 5,
  "done_tasks": [
   "os_pleven",
   "os_kyustendil",
@@ -16,12 +16,13 @@
   "rs_vidin",
   "rs_novi_pazar",
   "rs_harmanli",
-  "rs_radomir"
+  "rs_radomir",
+  "rs_tsarevo"
  ],
  "pause_until": 0,
- "cycle_reqs": 28,
- "disc": 0,
- "blocked_runs": 0,
+ "cycle_reqs": 0,
+ "disc": 1,
+ "blocked_runs": 1,
  "gapq": [],
  "gapv": 1,
  "gapstats": {
