@@ -2,8 +2,8 @@
  "task": 15,
  "year_i": 4,
  "kind_i": 0,
- "n": 233,
- "misses": 0,
+ "n": 277,
+ "misses": 10,
  "done_tasks": [
   "os_pleven",
   "os_kyustendil",
