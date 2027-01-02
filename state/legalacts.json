@@ -2,7 +2,7 @@
  "task": 15,
  "year_i": 2,
  "kind_i": 0,
- "n": 205,
+ "n": 459,
  "misses": 9,
  "done_tasks": [
   "os_pleven",
@@ -22,7 +22,7 @@
   "rs_parvomay"
  ],
  "pause_until": 0,
- "cycle_reqs": 445,
+ "cycle_reqs": 971,
  "disc": 1,
  "blocked_runs": 0,
  "gapq": [],
