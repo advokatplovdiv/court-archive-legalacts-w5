@@ -1,6 +1,6 @@
 {
  "repo": "advokatplovdiv/court-archive-legalacts-w5",
- "updated": "2027-01-02 03:27 UTC",
+ "updated": "2027-01-02 03:57 UTC",
  "tasks": [
   {
    "court": "os_pleven",
@@ -161,7 +161,7 @@
    "label": "РС Първомай",
    "phase": 1,
    "years": "2020-2015",
-   "state": "върви",
+   "state": "готово",
    "at": "",
    "from": "",
    "decisions": 946,
@@ -172,10 +172,10 @@
    "label": "РС Средец",
    "phase": 1,
    "years": "2020-2015",
-   "state": "чака",
-   "at": "",
+   "state": "върви",
+   "at": "2020 вид 01 № 423",
    "from": "",
-   "decisions": 0,
+   "decisions": 75,
    "other": 0
   },
   {
@@ -307,7 +307,7 @@
    "state": "чака",
    "at": "",
    "from": "",
-   "decisions": 0,
+   "decisions": 75,
    "other": 0
   },
   {
